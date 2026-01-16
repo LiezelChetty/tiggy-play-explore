@@ -1,50 +1,31 @@
-# Welcome to your Expo app 👋
+# Tiggy Play Explore
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A small, playful web experiment built for a toddler.
 
-## Get started
+## What this is
 
-1. Install dependencies
+Tiggy Play Explore is a simple interactive game designed to encourage curiosity, exploration, and cause-and-effect play for very young children.
 
-   ```bash
-   npm install
-   ```
+It’s intentionally minimal — no scores, no levels, no instructions — just shapes, movement, and interaction.
 
-2. Start the app
+## Why I built it
 
-   ```bash
-   npx expo start
-   ```
+I built this as a personal project while exploring how digital experiences can be calm, accessible, and age-appropriate for toddlers.
 
-In the output, you'll find options to open the app in a
+Most games are either overstimulating or assume a level of understanding that very young children don’t yet have. This project was a way to experiment with the opposite: slower pacing, simple interactions, and visual feedback without pressure.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Design approach
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- No reading required
+- Large, touch-friendly elements
+- Immediate visual feedback
+- Minimal colour palette
+- No failure states
 
-## Get a fresh project
+The focus is on exploration rather than goals.
 
-When you're ready, run:
+## Status
 
-```bash
-npm run reset-project
-```
+This is an experimental project and a work in progress.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+It’s not intended to be a polished product — it’s a space to test ideas around interaction, simplicity, and playful design.
